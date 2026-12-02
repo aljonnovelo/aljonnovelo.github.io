@@ -26,9 +26,9 @@
           </div>
           {% if job.photos.size > 1 %}
           <div class="organization-carousel__controls">
-            <button type="button" data-carousel-prev aria-label="Previous photo of {{job.company}}">Previous</button>
+            <button type="button" data-carousel-prev aria-label="Previous photo of {{job.company}}">←</button>
             <span data-carousel-status aria-live="polite">1 / {{job.photos.size}}</span>
-            <button type="button" data-carousel-next aria-label="Next photo of {{job.company}}">Next</button>
+            <button type="button" data-carousel-next aria-label="Next photo of {{job.company}}">→</button>
           </div>
           {% endif %}
         </div>
